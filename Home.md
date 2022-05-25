@@ -1,12 +1,12 @@
 # Integrantes:
 
-1. Edgar Adrian Rodriguez Fernandez.
+1. Edgar Adrian Rodriguez Fernandez.  Rol: LIDER
 
-1. Juan Camilo Marin Usuga.
+1. Juan Camilo Marin Usuga.  Rol: CONSTRUCTOR
 
-1. Santiago Cifuentes Jaramillo.
+1. Santiago Cifuentes Jaramillo. Rol: DISEÑADOR
 
-1. Jireh Silva Medina
+1. Jireh Silva Medina Rol : DOCUMENTADORA
 
 
 Descripción del proyecto: PANEL SOLAR CASERO.
