@@ -6,8 +6,7 @@
 
 1. Santiago Cifuentes Jaramillo. Rol: DISEÑADOR
 
-1. Jireh Silva Medina Rol : DOCUMENTADORA
-
+1. Jireh Silva Medina Rol : TACAÑA
 
 Descripción del proyecto: PANEL SOLAR CASERO.
 
