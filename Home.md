@@ -11,5 +11,7 @@
 Descripción del proyecto: PANEL SOLAR CASERO.
 
 Es para los estudiantes que lleven el celular descargado, cargarlo en la escuela. Mediante el panel solar
-![0](https://user-images.githubusercontent.com/101898454/171924978-1905c0a4-172a-4ca4-b372-03f6d266e8b7.jpg)
-.
+
+
+![IMG-20220525-WA0006 (2)](https://user-images.githubusercontent.com/101898454/171925185-b5490039-13b2-4033-a481-21293d8b59f2.jpg)
+
